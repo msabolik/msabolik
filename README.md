@@ -17,7 +17,7 @@ same standards, nothing reaches production without me.
 group in Skopje — self-hosted Nginx/Apache estate, AWS, Cloudflare, and the
 WooCommerce stores on top of it.
 
-**Open source:** [Shipping Migrator for WooCommerce](https://github.com/msabolik/shipping-migrator-for-woocommerce)
+**Open source:** [Shipping Migrator for WooCommerce](https://wordpress.org/plugins/shipping-migrator-for-woocommerce/)
 — export and import WooCommerce shipping zones, methods and classes between sites.
 
 **Open to** remote long-term contract work.
