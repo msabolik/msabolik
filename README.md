@@ -20,6 +20,8 @@ WooCommerce stores on top of it.
 **Open source:** [Shipping Migrator for WooCommerce](https://wordpress.org/plugins/shipping-migrator-for-woocommerce/)
 — export and import WooCommerce shipping zones, methods and classes between sites.
 
+**Sponsor:** if my open-source work saves you time, [support it on GitHub Sponsors](https://github.com/sponsors/msabolik).
+
 **Open to** remote long-term contract work.
 
 [LinkedIn](https://www.linkedin.com/in/msabolik/) · [WordPress.org](https://profiles.wordpress.org/msabolik/)
